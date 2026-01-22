@@ -1,8 +1,8 @@
 //
 //  BPMKeyDetectorApp.swift
-//  BPMKeyDetector
+//  BPM Key Detector
 //
-//  Created by Tito Ebiwonjumi on 1/21/26.
+//  Main app entry point
 //
 
 import SwiftUI
@@ -12,6 +12,12 @@ struct BPMKeyDetectorApp: App {
     var body: some Scene {
         WindowGroup {
             ContentView()
+                .frame(minWidth: 600, minHeight: 500)
+        }
+        .windowStyle(.hiddenTitleBar)
+        .commands {
+            // Remove default "New Window" command
+            CommandGroup(replacing: .newItem) {}
         }
     }
 }
